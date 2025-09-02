@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f8f9fa;
+}
+
+.encabezado-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.navegacion-principal {
+    display: flex;
+}
+
+.enlaces-nav {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.enlaces-nav li {
+    margin: 0 15px;
+    position: relative;
+}
+
+.enlaces-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.enlaces-nav a:hover {
+    color: #007bff;
+}
+
+.insignia-nueva {
+    position: absolute;
+    top: -10px;
+    right: -25px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 10px;
+}
+
+.menu-alternar {
+    display: none;
+}
+
+.seccion-hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 30px;
+    background-color: #fff;
+    gap: 50px;
+}
+
+.contenido-hero {
+    flex: 1;
+    max-width: 500px;
+}
+
+.contenido-hero h2 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.subtitulo {
+    color: #4a00e0;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.lista-caracteristicas {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+}
+
+.lista-caracteristicas li {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.marca-verificacion {
+    color: #1a8e23;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.icono-info {
+    color: #aaa;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.caja-precios {
+    margin: 20px 0;
+}
+
+.etiqueta-precio {
+    font-size: 32px;
+    margin: 0;
+    color: #333;
+}
+
+.precio {
+    font-weight: bold;
+}
+
+.info-precio {
+    color: #888;
+    margin: 5px 0 20px 0;
+}
+
+.llamado-y-temporizador {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: #5d34ff;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #4a00e0;
+}
+
+.temporizador-cuenta-atras {
+    display: inline-block;
+    background-color: #f0f0f0;
+    color: #444;
+    padding: 15px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.texto-pequeño {
+    font-size: 14px;
+    color: #888;
+    margin-top: 15px;
+}
+
+.imagen-hero {
+    flex: 1;
+    max-width: 600px;
+}
+
+.imagen-hero img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.seccion-testimonios {
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.seccion-testimonios h3 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 60px;
+}
+
+.contenedor-testimonios {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tarjeta-testimonio {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 350px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.foto-perfil {
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.tarjeta-testimonio h4 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.rol {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #888;
+}
+
+.calificacion-estrellas {
+    color: #ffc107;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.tarjeta-testimonio p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.leer-mas {
+    color: #5d34ff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+.btn-secundario:hover {
+    background-color: #5d34ff;
+    color: #fff;
+}
+
+.seccion-migracion {
+    padding: 80px 30px;
+    background-color: #3b2075;
+    color: #fff;
+    text-align: center;
+}
+
+.contenedor-migracion {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.seccion-migracion h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.intro-migracion {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+}
+
+.pasos-migracion {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.tarjeta-migracion {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icono-tarjeta {
+    flex-shrink: 0;
+    margin-bottom: 10px;
+}
+
+.icono-tarjeta img {
+    width: 40px;
+    height: 40px;
+}
+
+.contenido-tarjeta h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.contenido-tarjeta p {
+    font-size: 16px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.pie-pagina-principal {
+    background-color: #fff;
+    color: #333;
+    padding: 50px 30px 30px;
+    border-top: 1px solid #eee;
+}
+
+.pie-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+}
+
+.logo-y-pagos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.logo-pie {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #333;
+}
+
+.pagos-pie {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.pagos-pie img {
+    height: 25px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.pagos-pie span {
+    color: #4a00e0;
+    font-size: 14px;
+}
+
+.pie-central {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.enlaces-pie {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.enlaces-pie a {
+    color: #555;
+    text-decoration: none;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.iconos-sociales {
+    display: flex;
+    gap: 15px;
+}
+
+.iconos-sociales a img {
+    width: 25px;
+    height: 25px;
+}
+
+.pie-inferior-texto {
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    padding-top: 20px;
+    font-size: 14px;
+    color: #888;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.pie-inferior-texto p {
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+    
+    .navegacion-principal {
+        display: none;
+    }
+    
+    .menu-alternar {
+        display: block;
+        font-size: 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .seccion-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .contenido-hero h2 {
+        font-size: 32px;
+    }
+
+    .caja-precios {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .llamado-y-temporizador {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contenedor-testimonios {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta-testimonio {
+        max-width: 90%;
+    }
+
+    .pasos-migracion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta-migracion {
+        max-width: 90%;
+        text-align: center;
+        align-items: center;
+        display: flex;
+    }
+
+    .pie-superior {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .logo-y-pagos,
+    .pie-central {
+        align-items: center;
+    }
+
+    .iconos-sociales {
+        justify-content: center;
+    }
+
+    .enlaces-pie {
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .pie-inferior-texto p {
+        white-space: normal;
+    }
+}
